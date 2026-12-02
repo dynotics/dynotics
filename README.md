@@ -4,7 +4,7 @@
 
 **Dylan Chin** / CS @ NYU '28 / Brooklyn, New York
 
-Networking Engineer @ NYU HSRN / Technical Lead @ Urban Arts Founders Lab
+Networking Engineer @ NYU HSRN / Prev Technical Lead @ Urban Arts Founders Lab
 
 ## Projects
 
